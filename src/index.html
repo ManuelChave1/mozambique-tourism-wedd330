@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover beautiful places to visit in Mozambique." />
+  <meta name="author" content="Manuel Chave">
+  <link rel="shortcut icon" href="/images/app-icon.svg" type="image/svg">
+  <link rel="stylesheet" href="/css/style.css" />
+  <script type="module" src="js/main.js"></script>
+  <title>Explore Mozambique | Tourism Guide</title>
+</head>
+
+<body>
+  <header class="site-header" id="header">
+
+  </header>
+  <main>
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="hero">
+        <h1 id="home-title">Discover Mozambique</h1>
+        <p>Find beautiful places to visit in Mozambique</p>
+      </div>
+    </section>
+    <section id="explore" class="explore-section" aria-label="Find destinations">
+      <div class="search-panel">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" placeholder="Search destinations..." aria-label="Search destinations" />
+        </label>
+        <label class="select-box">
+          <span class="sr-only">Select province</span>
+          <select>
+            <option value="">Select Province</option>
+            <option>Inhambane</option>
+            <option>Sofala</option>
+            <option>Nampula</option>
+            <option>Maputo City</option>
+            <option>Cabo Delgado</option>
+          </select>
+          <span aria-hidden="true">⌄</span>
+        </label>
+        <label class="select-box">
+          <span class="sr-only">Select activity</span>
+          <select>
+            <option value="">Select Activity</option>
+            <option>Beach</option>
+            <option>Diving</option>
+            <option>Swimming</option>
+            <option>Wildlife</option>
+            <option>Culture</option>
+          </select>
+          <span aria-hidden="true">⌄</span>
+        </label>
+        <button class="button button-search" type="button">Search</button>
+      </div>
+      <section class="destination-section" aria-label="Destinations">
+        <div class="destination-grid">
+          <article class="destination-card">
+            <img class="destination-image"
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+              alt="Ocean and shoreline at Tofo Beach" />
+            <div class="destination-card-content">
+              <h2>Tofo Beach</h2>
+              <p class="destination-province">Inhambane</p>
+              <a class="button button-small" href="/details/details.html">View More</a>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img class="destination-image"
+              src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+              alt="Tropical beach in the Bazaruto Archipelago" />
+            <div class="destination-card-content">
+              <h2>Bazaruto Archipelago</h2>
+              <p class="destination-province">Inhambane</p>
+              <a class="button button-small" href="/details/details.html">View More</a>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img class="destination-image"
+              src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+              alt="Green landscape in Gorongosa National Park" />
+            <div class="destination-card-content">
+              <h2>Gorongosa National Park</h2>
+              <p class="destination-province">Sofala</p>
+              <a class="button button-small" href="/details/details.html">View More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer">
+
+  </footer>
+</body>
+
+</html>

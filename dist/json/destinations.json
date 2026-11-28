@@ -1,0 +1,417 @@
+[
+  {
+    "id": "tofo",
+    "name": "Tofo Beach",
+    "province": "Inhambane",
+    "location": "Tofo, Inhambane Province",
+    "description": "Tofo Beach is one of the most famous beaches in Mozambique, known for its clear water and great diving spots.",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -23.8583,
+    "longitude": 35.5475,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Swimming"
+    ]
+  },
+  {
+    "id": "bazaruto",
+    "name": "Bazaruto Archipelago",
+    "province": "Inhambane",
+    "location": "Bazaruto Islands, off the coast of Vilankulo",
+    "description": "Explore turquoise lagoons, coral reefs, and white-sand beaches across this Indian Ocean island chain.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -21.6504,
+    "longitude": 35.4692,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Snorkeling",
+      "Island hopping"
+    ]
+  },
+  {
+    "id": "gorongosa",
+    "name": "Gorongosa National Park",
+    "province": "Sofala",
+    "location": "Southern end of the Great African Rift Valley",
+    "description": "A diverse wildlife reserve of savanna, woodland, wetlands, and mountain scenery.",
+    "image": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -18.9833,
+    "longitude": 34.3500,
+    "activities": [
+      "Wildlife",
+      "Safari",
+      "Birdwatching",
+      "Hiking"
+    ]
+  },
+  {
+    "id": "ilha-de-mocambique",
+    "name": "Island of Mozambique",
+    "province": "Nampula",
+    "location": "Mozambique Island, northern Mozambique",
+    "description": "A historic island with a UNESCO-listed town and a rich Swahili and Portuguese heritage.",
+    "image": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -15.0344,
+    "longitude": 40.7358,
+    "activities": [
+      "Culture",
+      "History",
+      "Architecture",
+      "Swimming"
+    ]
+  },
+  {
+    "id": "maputo",
+    "name": "Maputo",
+    "province": "Maputo City",
+    "location": "Southern Mozambique, along Maputo Bay",
+    "description": "A lively capital with broad avenues, historic architecture, local markets, and a celebrated food scene.",
+    "image": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -25.9692,
+    "longitude": 32.5732,
+    "activities": [
+      "Culture",
+      "City walks",
+      "Local dining",
+      "Markets"
+    ]
+  },
+  {
+    "id": "quirimbas",
+    "name": "Quirimbas Archipelago",
+    "province": "Cabo Delgado",
+    "location": "Northern coast of Mozambique",
+    "description": "A remote chain of coral islands, mangrove forests, and historic coastal settlements.",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -12.3500,
+    "longitude": 40.6000,
+    "activities": [
+      "Beach",
+      "Snorkeling",
+      "Kayaking",
+      "Culture"
+    ]
+  },
+  {
+    "id": "ponta-do-ouro",
+    "name": "Ponta do Ouro",
+    "province": "Maputo",
+    "location": "Ponta do Ouro, Maputo Province",
+    "description": "A beautiful coastal destination famous for its golden beaches, dolphins, diving, and ocean adventures.",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -26.8442,
+    "longitude": 32.8853,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Dolphin watching",
+      "Snorkeling"
+    ]
+  },
+  {
+    "id": "ponta-mamoli",
+    "name": "Ponta Mamoli",
+    "province": "Maputo",
+    "location": "Ponta Mamoli, Maputo Province",
+    "description": "A peaceful coastal paradise with pristine beaches, dunes, and beautiful marine life.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -26.7200,
+    "longitude": 32.8900,
+    "activities": [
+      "Beach",
+      "Snorkeling",
+      "Swimming",
+      "Relaxation"
+    ]
+  },
+  {
+    "id": "maputo-special-reserve",
+    "name": "Maputo Special Reserve",
+    "province": "Maputo",
+    "location": "Matutuine District, Maputo Province",
+    "description": "An extraordinary conservation area featuring elephants, wetlands, coastal forests, and beautiful lakes.",
+    "image": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -26.5050,
+    "longitude": 32.8500,
+    "activities": [
+      "Safari",
+      "Wildlife",
+      "Birdwatching",
+      "Nature"
+    ]
+  },
+  {
+    "id": "inharime-lakes",
+    "name": "Inharrime Lakes",
+    "province": "Inhambane",
+    "location": "Inharrime District, Inhambane Province",
+    "description": "A scenic destination known for its freshwater lakes, peaceful surroundings, and traditional fishing communities.",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -24.4800,
+    "longitude": 35.0000,
+    "activities": [
+      "Fishing",
+      "Boating",
+      "Photography",
+      "Nature"
+    ]
+  },
+  {
+    "id": "vilankulo",
+    "name": "Vilankulo",
+    "province": "Inhambane",
+    "location": "Vilankulo, Inhambane Province",
+    "description": "A popular coastal town and gateway to the spectacular Bazaruto Archipelago, offering beautiful beaches and ocean activities.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -22.0000,
+    "longitude": 35.3167,
+    "activities": [
+      "Beach",
+      "Sailing",
+      "Diving",
+      "Island hopping"
+    ]
+  },
+  {
+    "id": "pomene",
+    "name": "Pomene Nature Reserve",
+    "province": "Inhambane",
+    "location": "Pomene, Inhambane Province",
+    "description": "A remote coastal paradise featuring beautiful beaches, mangroves, coral reefs, and diverse marine life.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -22.9000,
+    "longitude": 35.5500,
+    "activities": [
+      "Beach",
+      "Snorkeling",
+      "Fishing",
+      "Birdwatching"
+    ]
+  },
+  {
+    "id": "zavora",
+    "name": "Zavora Beach",
+    "province": "Inhambane",
+    "location": "Zavora, Inhambane Province",
+    "description": "A quiet beach destination famous for its coastal scenery, diving opportunities, and relaxing atmosphere.",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -24.5000,
+    "longitude": 35.2000,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Fishing",
+      "Swimming"
+    ]
+  },
+  {
+    "id": "limpopo-national-park",
+    "name": "Limpopo National Park",
+    "province": "Gaza",
+    "location": "Massingir District, Gaza Province",
+    "description": "A vast wilderness area with savannas, wildlife, and remarkable African landscapes forming part of the Greater Limpopo Transfrontier Park.",
+    "image": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -23.0000,
+    "longitude": 31.8000,
+    "activities": [
+      "Safari",
+      "Wildlife",
+      "Camping",
+      "Birdwatching"
+    ]
+  },
+  {
+    "id": "xai-xai-beach",
+    "name": "Xai-Xai Beach",
+    "province": "Gaza",
+    "location": "Xai-Xai, Gaza Province",
+    "description": "A beautiful beach with warm Indian Ocean waters, coastal reefs, and excellent opportunities for relaxation.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -25.0553,
+    "longitude": 33.7333,
+    "activities": [
+      "Beach",
+      "Swimming",
+      "Fishing",
+      "Snorkeling"
+    ]
+  },
+  {
+    "id": "bilene",
+    "name": "Praia do Bilene",
+    "province": "Gaza",
+    "location": "Bilene, Gaza Province",
+    "description": "A popular holiday destination known for the beautiful Uembje Lagoon, calm waters, and white sandy beaches.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -25.2667,
+    "longitude": 33.2667,
+    "activities": [
+      "Swimming",
+      "Kayaking",
+      "Boating",
+      "Beach"
+    ]
+  },
+  {
+    "id": "gorongosa-mountain",
+    "name": "Mount Gorongosa",
+    "province": "Sofala",
+    "location": "Gorongosa District, Sofala Province",
+    "description": "A spectacular mountain ecosystem with rainforests, waterfalls, incredible biodiversity, and panoramic views.",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -18.5000,
+    "longitude": 34.0667,
+    "activities": [
+      "Hiking",
+      "Nature",
+      "Birdwatching",
+      "Photography"
+    ]
+  },
+  {
+    "id": "beira",
+    "name": "Beira",
+    "province": "Sofala",
+    "location": "Beira, Sofala Province",
+    "description": "A historic coastal city with Portuguese-influenced architecture, beautiful beaches, and a lively port atmosphere.",
+    "image": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -19.8436,
+    "longitude": 34.8389,
+    "activities": [
+      "Culture",
+      "History",
+      "Architecture",
+      "City walks"
+    ]
+  },
+  {
+    "id": "chimoio",
+    "name": "Chimoio",
+    "province": "Manica",
+    "location": "Chimoio, Manica Province",
+    "description": "A vibrant city surrounded by green landscapes, agricultural areas, and scenic mountains.",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -19.1164,
+    "longitude": 33.4833,
+    "activities": [
+      "Culture",
+      "Nature",
+      "Photography",
+      "City walks"
+    ]
+  },
+  {
+    "id": "mount-binga",
+    "name": "Mount Binga",
+    "province": "Manica",
+    "location": "Chimanimani Mountains, Manica Province",
+    "description": "The highest mountain in Mozambique, offering dramatic landscapes, mountain trails, and breathtaking natural scenery.",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -19.7717,
+    "longitude": 33.0667,
+    "activities": [
+      "Mountain climbing",
+      "Hiking",
+      "Camping",
+      "Photography"
+    ]
+  },
+  {
+    "id": "chimanimani-national-park",
+    "name": "Chimanimani National Park",
+    "province": "Manica",
+    "location": "Sussundenga District, Manica Province",
+    "description": "A beautiful mountainous conservation area featuring forests, waterfalls, rare plants, and impressive hiking landscapes.",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -19.7500,
+    "longitude": 33.1000,
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Waterfalls",
+      "Nature"
+    ]
+  },
+  {
+    "id": "nacala",
+    "name": "Nacala Beach",
+    "province": "Nampula",
+    "location": "Nacala, Nampula Province",
+    "description": "A coastal destination with turquoise waters, beautiful sandy beaches, and excellent diving opportunities.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -14.5428,
+    "longitude": 40.6728,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Swimming",
+      "Fishing"
+    ]
+  },
+  {
+    "id": "ilha-de-angoche",
+    "name": "Angoche",
+    "province": "Nampula",
+    "location": "Angoche, Nampula Province",
+    "description": "A coastal town with a rich maritime history, traditional fishing communities, and beautiful nearby islands.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -16.2325,
+    "longitude": 39.9086,
+    "activities": [
+      "Culture",
+      "Fishing",
+      "Beach",
+      "Island exploration"
+    ]
+  },
+  {
+    "id": "pemba",
+    "name": "Pemba",
+    "province": "Cabo Delgado",
+    "location": "Pemba, Cabo Delgado Province",
+    "description": "A beautiful coastal city known for its turquoise bay, white sandy beaches, and opportunities for marine adventures.",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -12.9739,
+    "longitude": 40.5178,
+    "activities": [
+      "Beach",
+      "Diving",
+      "Snorkeling",
+      "Culture"
+    ]
+  },
+  {
+    "id": "ile-ibo",
+    "name": "Ibo Island",
+    "province": "Cabo Delgado",
+    "location": "Ibo Island, Quirimbas Archipelago",
+    "description": "A fascinating historic island featuring old Portuguese architecture, traditional silversmiths, and beautiful coastal scenery.",
+    "image": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -12.3500,
+    "longitude": 40.6000,
+    "activities": [
+      "History",
+      "Culture",
+      "Architecture",
+      "Island exploration"
+    ]
+  },
+  {
+    "id": "mecufi",
+    "name": "Mecúfi Beach",
+    "province": "Cabo Delgado",
+    "location": "Mecúfi District, Cabo Delgado Province",
+    "description": "A peaceful coastal destination featuring tropical beaches, fishing communities, and scenic Indian Ocean landscapes.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=85",
+    "latitude": -13.1000,
+    "longitude": 40.5500,
+    "activities": [
+      "Beach",
+      "Fishing",
+      "Swimming",
+      "Photography"
+    ]
+  }
+]
