@@ -8,7 +8,7 @@
   <meta name="author" content="Manuel Chave">
   <link rel="shortcut icon" href="/images/app-icon.svg" type="image/svg">
   <link rel="stylesheet" href="/css/style.css" />
-  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/favorites.js"></script>
   <title>My Saved Places | Mozambique Tourism Guide</title>
 </head>
 
@@ -18,52 +18,8 @@
   </header>
   <main class="favorites-main">
     <h1 class="saved-heading"><span aria-hidden="true">♥</span> My Saved Places</h1>
-    <div class="saved-list">
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Ocean and shoreline at Tofo Beach" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Tofo Beach</h2>
-            <p class="destination-province">Inhambane</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Tropical beach in the Bazaruto Archipelago" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Bazaruto Archipelago</h2>
-            <p class="destination-province">Inhambane</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Green landscape in Gorongosa National Park" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Gorongosa National Park</h2>
-            <p class="destination-province">Sofala</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
+    <div class="saved-list" aria-live="polite">
+      <p class="loading-message">Loading saved destinations...</p>
     </div>
   </main>
   <footer class="site-footer" id="footer">

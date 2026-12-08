@@ -4,61 +4,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Learn about Tofo Beach in Mozambique." />
+  <meta name="description" content="Explore destination details, local weather, and nearby attractions in Mozambique." />
   <meta name="author" content="Manuel Chave">
   <link rel="shortcut icon" href="/images/app-icon.svg" type="image/svg">
   <link rel="stylesheet" href="/css/style.css" />
-  <script type="module" src="/js/main.js"></script>
-  <title>Tofo Beach | Mozambique Tourism Guide</title>
+  <script type="module" src="/js/details.js"></script>
+  <title>Destination Details | Mozambique Tourism Guide</title>
 </head>
 
 <body>
   <header class="site-header" id="header">
 
   </header>
-  <main class="details-main">
-    <a class="back-link" href="/explore">← Back to Destinations</a>
-    <div class="detail-grid">
-      <section class="detail-primary">
-        <img class="detail-image"
-          src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
-          alt="Ocean and shoreline at Tofo Beach" />
-        <div class="detail-title-row">
-          <h1>Tofo Beach</h1>
-        </div>
-        <p class="province-line">⌖ Inhambane</p>
-        <p class="detail-description">Tofo Beach is one of the most famous beaches in Mozambique, known for its clear
-          water and great diving spots.</p>
-        <p class="activities-line">
-          <strong>Activities:</strong>
-          <span class="activity-chip">✓ Beach</span>
-          <span class="activity-chip">✓ Diving</span>
-          <span class="activity-chip">✓ Swimming</span>
-        </p>
-        <span class="button save-button">♡ Save to Favorites</span>
-      </section>
-      <aside class="detail-sidebar">
-        <section class="info-card">
-          <h2>☀ Weather Information</h2>
-          <div class="weather-content">
-            <span class="weather-icon" aria-hidden="true">☀</span>
-            <div>
-              <p class="weather-temperature">28°C</p>
-              <p class="weather-description">Sunny</p>
-              <p class="weather-range">Max: 30°C &nbsp; Min: 22°C</p>
-            </div>
-          </div>
-        </section>
-        <section class="info-card">
-          <h2>⌖ Nearby Attractions</h2>
-          <ul class="attraction-list">
-            <li>Tofo Market</li>
-            <li>Blue Ocean Lodge</li>
-            <li>Dolphin Bay</li>
-          </ul>
-        </section>
-      </aside>
-    </div>
+  <main class="details-main" id="detail-content" aria-live="polite">
+    <p class="loading-message">Loading destination details...</p>
   </main>
   <footer class="site-footer" id="footer">
 

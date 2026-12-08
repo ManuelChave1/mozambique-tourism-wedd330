@@ -1,34 +1,67 @@
-export function renderListWithTemplate(templateFn, parentElement, list, position = "afterbegin", clear = false) {
-    const HTMLString = list.map(templateFn)
+export const FAVORITES_KEY = "mozambiqueTourismFavorites";
 
-    if (clear === false) {
-        parentElement.insertAdjacentHTML(position, HTMLString.join(""))
-
-    }
-
+export async function loadDestinations() {
+  const response = await fetch("/json/destinations.json");
+  if (!response.ok) {
+    throw new Error(`Could not load destinations (${response.status}).`);
+  }
+  const destinations = await response.json();
+  if (!Array.isArray(destinations)) {
+    throw new Error("Destination data has an unexpected format.");
+  }
+  return destinations;
 }
 
-export function renderWithTemplate(templateFn, parentElement, data, callback) {
-    parentElement.innerHTML = templateFn;
-    if (callback) {
-        callback(data);
-    }
+export function getFavorites() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FAVORITES_KEY) || "[]");
+    return Array.isArray(saved) ? saved.filter((id) => typeof id === "string") : [];
+  } catch (error) {
+    console.error("Could not read saved destinations from localStorage.", error);
+    return [];
+  }
 }
 
-export async function loadTemplate(path) {
-    const response = await fetch(path);
-    const template = await response.text();
-    return template;
+export function toggleFavorite(id) {
+  const favorites = getFavorites();
+  const updated = favorites.includes(id)
+    ? favorites.filter((favoriteId) => favoriteId !== id)
+    : [...favorites, id];
+  localStorage.setItem(FAVORITES_KEY, JSON.stringify(updated));
+  updateFavoriteCount();
+  return updated.includes(id);
+}
+
+export function updateFavoriteCount() {
+  const count = document.querySelector("#saved-count");
+  if (count) {
+    count.textContent = String(getFavorites().length);
+  }
+}
+
+export function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  })[character]);
 }
 
 export async function loadHeaderFooter() {
-    const header = await loadTemplate("/partials/header.html");
-    const footer = await loadTemplate("/partials/footer.html");
-
-    const headerTemplate = document.getElementById("header");
-    const footerTemplate = document.getElementById("footer");
-
-    renderWithTemplate(header, headerTemplate)
-    renderWithTemplate(footer, footerTemplate)
-
+  const [headerResponse, footerResponse] = await Promise.all([
+    fetch("/partials/header.html"),
+    fetch("/partials/footer.html"),
+  ]);
+  if (!headerResponse.ok || !footerResponse.ok) {
+    throw new Error("Could not load the site header or footer.");
+  }
+  const [header, footer] = await Promise.all([
+    headerResponse.text(),
+    footerResponse.text(),
+  ]);
+  document.querySelector("#header").innerHTML = header;
+  document.querySelector("#footer").innerHTML = footer;
+  updateFavoriteCount();
 }

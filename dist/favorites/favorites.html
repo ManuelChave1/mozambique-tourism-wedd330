@@ -8,79 +8,19 @@
   <meta name="author" content="Manuel Chave">
   <link rel="shortcut icon" href="/images/app-icon.svg" type="image/svg">
   <title>My Saved Places | Mozambique Tourism Guide</title>
-  <script type="module" crossorigin src="/assets/main-I3iSxVNr.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-DNrSB1Po.css">
+  <script type="module" crossorigin src="/assets/favorites-DqDIMfeR.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/utils-DAR0GBRy.js">
+  <link rel="stylesheet" crossorigin href="/assets/utils-Bg1-HM29.css">
 </head>
 
 <body>
   <header class="site-header" id="header">
-    <!-- <div class="header-inner">
-      <a class="brand" href="/" aria-label="Mozambique Tourism Guide home">
-        <img src="/images/app-icon.svg" alt="" />
-        <span>Mozambique<small>Tourism Guide</small></span>
-      </a>
-      <nav class="site-navigation" aria-label="Main navigation">
-        <a class="nav-link" href="/">Home</a>
-        <a class="nav-link" href="/explore">Explore</a>
-        <a class="nav-link active" href="/favorites.html">Saved Places</a>
-        <a class="nav-heart" href="/favorites.html" aria-label="Saved places">♥</a>
-      </nav>
-      <details class="mobile-menu">
-        <summary aria-label="Open navigation">☰</summary>
-        <nav aria-label="Mobile navigation">
-          <a href="/">Home</a><a href="/#explore">Explore</a><a href="/favorites.html">Saved Places</a>
-        </nav>
-      </details>
-    </div> -->
+
   </header>
   <main class="favorites-main">
     <h1 class="saved-heading"><span aria-hidden="true">♥</span> My Saved Places</h1>
-    <div class="saved-list">
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Ocean and shoreline at Tofo Beach" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Tofo Beach</h2>
-            <p class="destination-province">Inhambane</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Tropical beach in the Bazaruto Archipelago" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Bazaruto Archipelago</h2>
-            <p class="destination-province">Inhambane</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
-      <article class="saved-card">
-        <img class="destination-image"
-          src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-          alt="Green landscape in Gorongosa National Park" />
-        <div class="saved-card-content">
-          <div>
-            <h2>Gorongosa National Park</h2>
-            <p class="destination-province">Sofala</p>
-          </div>
-          <div class="saved-card-actions">
-            <a class="button button-small button-teal" href="/details.html">View More</a>
-            <span class="button button-small button-remove">▤ Remove</span>
-          </div>
-        </div>
-      </article>
+    <div class="saved-list" aria-live="polite">
+      <p class="loading-message">Loading saved destinations...</p>
     </div>
   </main>
   <footer class="site-footer" id="footer">

@@ -299,6 +299,22 @@ main {
   text-align: center;
 }
 
+.card-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.favorite-toggle {
+  color: #fff;
+  background: var(--ocean);
+}
+
+.favorite-toggle[aria-pressed="true"] {
+  background: var(--red);
+}
+
 .destination-card h2 {
   margin: 0;
   color: #122a39;
@@ -480,6 +496,14 @@ main {
   color: #536871;
 }
 
+.weather-attribution {
+  width: 100%;
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.65rem;
+  text-align: center;
+}
+
 .attraction-list {
   margin: 0;
   padding: 0 0 0 1rem;
@@ -617,6 +641,64 @@ main {
 
 .social-links a img {
   width: 40px;
+}
+
+@media (max-width: 760px) {
+  .search-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-box {
+    grid-column: 1 / -1;
+  }
+
+  .button-search {
+    grid-column: 1 / -1;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .header-inner {
+    min-height: 60px;
+  }
+
+  .site-navigation {
+    gap: 0.65rem;
+  }
+
+  .nav-link {
+    font-size: 0.75rem;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-card {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-card .destination-image {
+    height: 170px;
+  }
+
+  .saved-card-actions {
+    justify-content: flex-start;
+  }
+
+  .footer-inner {
+    padding-block: 0.55rem;
+    flex-direction: column;
+    text-align: center;
+  }
 }
 
 .sr-only {

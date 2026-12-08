@@ -8,8 +8,9 @@
   <meta name="author" content="Manuel Chave">
   <link rel="shortcut icon" href="/images/app-icon.svg" type="image/svg">
   <title>Explore Mozambique | Tourism Guide</title>
-  <script type="module" crossorigin src="/assets/main-I3iSxVNr.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-DNrSB1Po.css">
+  <script type="module" crossorigin src="/assets/home-CjjCd_qV.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/utils-DAR0GBRy.js">
+  <link rel="stylesheet" crossorigin href="/assets/utils-Bg1-HM29.css">
 </head>
 
 <body>
@@ -27,67 +28,29 @@
       <div class="search-panel">
         <label class="search-box">
           <span aria-hidden="true">⌕</span>
-          <input type="search" placeholder="Search destinations..." aria-label="Search destinations" />
+          <input id="destination-search" type="search" placeholder="Search destinations..."
+            aria-label="Search destinations" />
         </label>
         <label class="select-box">
           <span class="sr-only">Select province</span>
-          <select>
-            <option value="">Select Province</option>
-            <option>Inhambane</option>
-            <option>Sofala</option>
-            <option>Nampula</option>
-            <option>Maputo City</option>
-            <option>Cabo Delgado</option>
+          <select id="province-filter">
+            <option value="">All Provinces</option>
           </select>
           <span aria-hidden="true">⌄</span>
         </label>
         <label class="select-box">
           <span class="sr-only">Select activity</span>
-          <select>
-            <option value="">Select Activity</option>
-            <option>Beach</option>
-            <option>Diving</option>
-            <option>Swimming</option>
-            <option>Wildlife</option>
-            <option>Culture</option>
+          <select id="activity-filter">
+            <option value="">All Activities</option>
           </select>
           <span aria-hidden="true">⌄</span>
         </label>
-        <button class="button button-search" type="button">Search</button>
+        <button class="button button-search" id="search-button" type="button">Search</button>
       </div>
       <section class="destination-section" aria-label="Destinations">
-        <div class="destination-grid">
-          <article class="destination-card">
-            <img class="destination-image"
-              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-              alt="Ocean and shoreline at Tofo Beach" />
-            <div class="destination-card-content">
-              <h2>Tofo Beach</h2>
-              <p class="destination-province">Inhambane</p>
-              <a class="button button-small" href="/details/details.html">View More</a>
-            </div>
-          </article>
-          <article class="destination-card">
-            <img class="destination-image"
-              src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-              alt="Tropical beach in the Bazaruto Archipelago" />
-            <div class="destination-card-content">
-              <h2>Bazaruto Archipelago</h2>
-              <p class="destination-province">Inhambane</p>
-              <a class="button button-small" href="/details/details.html">View More</a>
-            </div>
-          </article>
-          <article class="destination-card">
-            <img class="destination-image"
-              src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-              alt="Green landscape in Gorongosa National Park" />
-            <div class="destination-card-content">
-              <h2>Gorongosa National Park</h2>
-              <p class="destination-province">Sofala</p>
-              <a class="button button-small" href="/details/details.html">View More</a>
-            </div>
-          </article>
-        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <p class="loading-message" id="destination-status" role="status">Loading destinations...</p>
+        <div class="destination-grid"></div>
       </section>
     </section>
   </main>
